@@ -233,7 +233,7 @@ LANGSMITH_API_KEY=your_langsmith_api_key
 LANGSMITH_PROJECT=TripMate-AI
 
 # Defaults
-DEFAULT_ORIGIN_IATA=DAC
+DEFAULT_ORIGIN_IATA=FRA
 ```
 
 ---
