@@ -155,7 +155,7 @@ This project uses **MCP (Model Context Protocol)** to connect multiple specializ
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/rkumar49/your-repo-name.git
+git clone https://github.com/rkumar49/Multi-Agent-AI-Travel-Planner-with-MCP.git
 cd your-repo-name
 ```
 
